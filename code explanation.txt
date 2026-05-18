@@ -1,0 +1,47 @@
+Restaurant Order and Supplier Management System - Code Explanation
+
+This project is a React-based prototype for managing restaurant orders, distributors, products, customers, and user roles.
+
+Main files:
+
+1. src/App.jsx
+This is the main application file. It contains the system pages, routes, role-based access control, order management logic, dashboards, and user interface components.
+
+2. public/products.txt
+This file stores product data outside the React code. Products are loaded from this TXT file using fetch(). This makes product updates easier because new products can be added without changing the main React code.
+
+Product TXT format:
+productId,distributorId,productName,price,unit
+
+Example:
+prod-1,dist-1,Chicken Breast (10kg),55,box
+
+3. Order item structure
+Orders do not store full product details inside the code. They store only productId and quantity. The application then finds the product name, unit, and price from products.txt.
+
+Example:
+items: [
+  { productId: "prod-1", quantity: 3 }
+]
+
+4. Automatic order status update
+The order status changes automatically after some time. The status flow is:
+Pending -> Confirmed -> Processing -> Shipped -> Delivered
+
+This was added to demonstrate order tracking and delivery progress in the prototype.
+
+5. Role-based access control
+The system has four roles:
+- Restaurant Manager
+- Salesperson
+- Distributor
+- Administrator
+
+Each role has access only to its own pages and functions. Protected routes are used to prevent unauthorized access.
+
+6. Main technologies used
+- React.js
+- JavaScript
+- React Router
+- Material UI
+

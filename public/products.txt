@@ -1,0 +1,8 @@
+prod-1,dist-1,Chicken Breast (10kg),55,box
+prod-2,dist-1,Fresh Milk (12L),18,pack
+prod-3,dist-2,Basmati Rice (25kg),40,bag
+prod-4,dist-2,Sunflower Oil (10L),28,can
+prod-5,dist-1,Fresh Tomatoes (10kg),18.5,box
+prod-6,dist-2,Pasta (20kg),25,bag
+prod-7,dist-2,Olive Oil (20L),70,can
+prod-8,dist-1,Mozzarella Cheese (5kg),32,pack
